@@ -1,7 +1,414 @@
 {
-  "generated_at": "2026-12-20T04:49:51.991369+00:00",
-  "count": 856,
+  "generated_at": "2026-12-21T05:23:25.098145+00:00",
+  "count": 843,
   "articles": [
+    {
+      "title": "한미그룹, 2026 자랑스러운 한미인 4인 시상",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336909",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T04:53:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "신약개발"
+      ]
+    },
+    {
+      "title": "‘듀피젠트’ 日서 2~11세 만성 자발 담마진 추가",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336908",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T04:46:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "임상3상"
+      ]
+    },
+    {
+      "title": "민·관이 함께 뛴 15년, 다이나믹바이오 올해도 14건 결실",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336907",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T03:43:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "바이오시밀러"
+      ]
+    },
+    {
+      "title": "중증 고중성지방혈증 치료제 FDA서 ‘신속심사’",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336903",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T03:16:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "임상3상"
+      ]
+    },
+    {
+      "title": "에이비엘바이오,이중항체 항암제 'ABL001' 마일스톤 기술료 수령",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336900",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T03:03:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "파이프라인"
+      ]
+    },
+    {
+      "title": "리터뉴, 얼루어 필리핀 뷰티 어워드 3관왕",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336897",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T02:32:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "제형"
+      ]
+    },
+    {
+      "title": "이욱세 대표 취임 1년 ,\"알보젠코리아,‘신뢰 헬스케어 파트너’ 도약\"",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336898",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T02:04:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "파이프라인"
+      ]
+    },
+    {
+      "title": "동종 최초 GLP-1 수용체 길항제 FDA 허가신청",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336894",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T02:04:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "임상시험"
+      ]
+    },
+    {
+      "title": "압타바이오, 경구용 황반변성 신약 'ABF-101' 미국 1상 투약 완료…첫 임상 데이터 확보 임박",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336890",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T01:44:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "임상1상"
+      ]
+    },
+    {
+      "title": "‘키트루다’+‘파드셉’ 근육침습성 방광암 日 승인",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336889",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T01:36:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "임상3상"
+      ]
+    },
+    {
+      "title": "올리브영, 미국 어바인에 3호점 개점",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336888",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T01:18:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "고시"
+      ]
+    },
+    {
+      "title": "미국 바이오시밀러 규제완화 3법, 대통령서명만...국내 기업 '호재'",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336887",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T01:14:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "바이오시밀러"
+      ]
+    },
+    {
+      "title": "인벤티지랩, 미국 전문매체에 마이크로플루이딕 기반 플랫폼 기술백서 발간",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336881",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T00:56:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "제형"
+      ]
+    },
+    {
+      "title": "K바이오-중국 혁신 기술 만난다…’바이오차이나’ 내년 3월 '수저우' 개최",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336880",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T00:50:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "신약개발"
+      ]
+    },
+    {
+      "title": "JW중외제약, 당뇨병 치료 개량신약 ‘엠파가드’ 공식 출시",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336878",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T00:48:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "개량신약"
+      ]
+    },
+    {
+      "title": "메디포스트 \"일본 후생노동성 '국외 특정세포가공물 제조시설 인정' 획득\"",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336879",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T00:47:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "임상3상"
+      ]
+    },
+    {
+      "title": "바이오솔루션 ‘카티로이드’ 미국 FDA 1/2상 IND 신청",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336877",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T00:40:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "후보물질"
+      ]
+    },
+    {
+      "title": "대봉엘에스, 차세대 피부 전달 기술 연구 확대",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336876",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-21T00:28:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "제형"
+      ]
+    },
+    {
+      "title": "휴젤, ISO 37001·37301 인증 획득… 준법·윤리경영 강화",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336871",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T23:40:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "승인"
+      ]
+    },
+    {
+      "title": "아이디바인, 미국 제약·바이오 공략… AI 임상예측 플랫폼 ‘Orus’ 현지 PoC 추진",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336874",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T23:39:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "신약개발"
+      ]
+    },
+    {
+      "title": "SK바이오사이언스, RSV 예방항체 임상 1b상 시험계획 승인",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336875",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T23:39:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "후보물질"
+      ]
+    },
+    {
+      "title": "제이알피바이오, 길경추출물 혈중 콜레스테롤 개선 기능성 원료 개발 본격화",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336872",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T23:38:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "기술이전"
+      ]
+    },
+    {
+      "title": "지엔티파마,치매 치료제 ‘크리스데살라진’ 신규 결정형 특허 일본서 첫 등록결정",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336870",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T23:36:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "임상2상"
+      ]
+    },
+    {
+      "title": "대봉엘에스, ‘차세대 피부 전달 기술’로 고기능성 소재 경쟁력 강화",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336869",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T23:32:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "제형"
+      ]
+    },
+    {
+      "title": "“42조 키트루다 특허만료 ‘가격 전쟁’…K-바이오시밀러 당당 합류”",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336866",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T23:06:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "후보물질"
+      ]
+    },
+    {
+      "title": "아이엠바이오로직스, 일라이 릴리 AI 신약개발 플랫폼 'Lilly TuneLab' 공식 참여",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336865",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T22:57:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "신약개발"
+      ]
+    },
+    {
+      "title": "재생의료 규제 장벽 낮추고 제품화 앞당긴다",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336864",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T22:55:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "제형"
+      ]
+    },
+    {
+      "title": "[2026년 결산] 약가제도 전면 개편…제네릭 중심 구조 '변곡점'",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336602",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T21:00:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "신약개발"
+      ]
+    },
+    {
+      "title": "[2026년 결산] 기술수출·공동개발·기술도입…K-제약바이오 사업개발 다각화",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336616",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T21:00:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "신약개발"
+      ]
+    },
+    {
+      "title": "[2026 결산] 마운자로·위고비에 국산 신약까지…비만치료제 경쟁 새 국면",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336532",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T21:00:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "제형"
+      ]
+    },
+    {
+      "title": "중국, 화장품 국가표준 체계 정비 속도",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336858",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T21:00:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "제형"
+      ]
+    },
+    {
+      "title": "[일본성형외과학회] 로킷헬스케어 \"당뇨발 궤양 약 85% 완전 치유\"上",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336862",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T21:00:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "임상시험"
+      ]
+    },
+    {
+      "title": "WHO 보고서 “고‧저소득국 의료비 격차 300배”",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336859",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T21:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "승인"
+      ]
+    },
+    {
+      "title": "제품 대신 ‘암 예방·연구’ 알렸다…노바티스·애브비, 소비자 반응 긍정적",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336860",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T21:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "고시"
+      ]
+    },
+    {
+      "title": "[일본성형외과학회] 로킷헬스케어, 투석 늦추고 무릎 되살린다…신장·연골 재생 도전下",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336861",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-20T21:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "FDA"
+      ]
+    },
+    {
+      "title": "ICH E6(R3) Module 3.2 - ICH",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sSWY3RXNJZjJteXVPTE4wbm5QYjJmNlg1WEVQMnN4OUVpd3Q1cnRxOXlXX2RUMUFueDNyQ2ZiaUxZODM0cDMxVTdjNUpHNkMxYXhWeTE0cnVOdGxrdU9yaDFieE1MN253ZkRkSUlVQ0NNNTAxME84QWxmMA?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-12-20T10:06:44+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "inspection"
+      ]
+    },
+    {
+      "title": "Q4B Annex 14 – Bacterial Endotoxins Test General Chapter - ICH",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WM0dGZDRQaGNxMHctV0lGb0xQWmpuaGZIa1lzRzNjLW85aGdWcXVTdmFocVpiZHRQS1FMUUlnbEpTTE1JRElnMExNczc3X1M0dWc?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-12-20T08:32:25+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "guideline"
+      ]
+    },
     {
       "title": "Q9(R1) – 2024-2025 Training Group on Quality Risk Management - ICH",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZb1ZxaW9HTGg0bzUxai1LdjdBay0xWElvSG9GckhiSGhoVHduR0EtRDEtOFZIaUJuek8xeXRRTzFFeHAwMUROQXc3eHRBQXFqYnFEbjJULWZrZXVlN19reGZSejJ6Rm9wSXBsY1VDM19VUkNR?oc=5",
@@ -11,17 +418,6 @@
       "category": "공통·규제",
       "matched_keywords": [
         "quality"
-      ]
-    },
-    {
-      "title": "Q4B Annex 6 – Uniformity of Dosage Units General Chapter - ICH",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BUVE2Y0JIRk90ZGhNQ2p1RDlVLTBJSGpld1ZDX1k2OVRmXzF5dlg0S0NQQTJzc3d3cGFET05uY0hUSlZPdjBGa1FJQWUzQWVM?oc=5",
-      "source": "ICH",
-      "region": "해외",
-      "published": "2026-12-20T02:45:34+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "guideline"
       ]
     },
     {
@@ -177,18 +573,7 @@
       "published": "2026-12-18T08:29:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "승인"
-      ]
-    },
-    {
-      "title": "제약바이오협회·이화여대, AI 신약 개발·전문 인력 양성 업무 협약",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UeFBxdGluZXBMZm9GekhpTG8ybzEycFU3bFBweGhtVDlTNDRJRlZqd3RFODdaMTByRWdIX3hueFhxM2FGV29JVUJZQ3FUQXBtQmNXdUJaVDM2cjFGRzJmakxZZzhLcDlrZnBsWQ?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-18T07:58:25+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
+        "FDA"
       ]
     },
     {
@@ -232,7 +617,7 @@
       "published": "2026-12-18T04:33:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "임상시험"
+        "임상2상"
       ]
     },
     {
@@ -254,7 +639,7 @@
       "published": "2026-12-18T03:09:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "임상시험"
+        "임상2상"
       ]
     },
     {
@@ -287,7 +672,7 @@
       "published": "2026-12-18T02:39:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "임상시험"
+        "임상1상"
       ]
     },
     {
@@ -313,17 +698,6 @@
       ]
     },
     {
-      "title": "약국경영대상,'정확하게 권하는 상'을 고르는 열하루",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336838",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-18T02:28:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "승인"
-      ]
-    },
-    {
       "title": "제이시스메디칼, 'KOREA DERMA 2026'서 덴서티 느와르 글로벌 홍보 강화",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336836",
       "source": "약업신문",
@@ -332,17 +706,6 @@
       "category": "공통·규제",
       "matched_keywords": [
         "식약처"
-      ]
-    },
-    {
-      "title": "뮤코다당질 축적증 B형 치료제 FDA 승인신청",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336835",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-18T02:00:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "임상시험"
       ]
     },
     {
@@ -362,9 +725,9 @@
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-18T01:53:00+00:00",
-      "category": "개발·연구",
+      "category": "품질관리(QC/QA)",
       "matched_keywords": [
-        "임상시험"
+        "품질관리"
       ]
     },
     {
@@ -395,9 +758,9 @@
       "source": "팜뉴스",
       "region": "국내",
       "published": "2026-12-18T00:47:54+00:00",
-      "category": "개발·연구",
+      "category": "공통·규제",
       "matched_keywords": [
-        "임상시험"
+        "식약처"
       ]
     },
     {
@@ -445,17 +808,6 @@
       ]
     },
     {
-      "title": "HLB 자회사 엘레바, 담관암 신약 ‘리픽투’ 미국 출시",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336820",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-18T00:15:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "승인"
-      ]
-    },
-    {
       "title": "데이셀코스메틱, ‘워터파랑 카멜리아 블룸 오일 투 폼’ 리뉴얼 론칭",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336815",
       "source": "약업신문",
@@ -500,17 +852,6 @@
       ]
     },
     {
-      "title": "메타바이오메드-리센스메디컬, 홈뷰티 제품 공동개발 및 사업화 MOU 체결",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336812",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-17T23:30:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "승인"
-      ]
-    },
-    {
       "title": "[단독] 현대차·테슬라 제쳤다...中 휴머노이드, 국내 제약 '재고망' 선점",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FSDhONERtWHNoemRsbl9URjBHYzhtdFVHQWc1UkgzRWY2dDg0VU4wVjVMZkREeXg5WDRYUFRrZElOeU54cjNiY1pYU1U2bG9tbDMwUldhZUFEN0xNWkRDNU9XenZ0bFB6ano0bA?oc=5",
       "source": "팜뉴스",
@@ -519,28 +860,6 @@
       "category": "생산·GMP",
       "matched_keywords": [
         "CMO"
-      ]
-    },
-    {
-      "title": "글로벌 보건의료 R&D의 숨은 장벽…계약 협상부터 IP 귀속까지",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336807",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-17T21:00:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
-      ]
-    },
-    {
-      "title": "한올바이오파마 박승국 대표 \"두 항체 중 ‘바토클리맙’을 먼저 개발한 이유\"",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336808",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-17T21:00:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
       ]
     },
     {
@@ -573,7 +892,7 @@
       "published": "2026-12-17T21:00:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "제형"
+        "후보물질"
       ]
     },
     {
@@ -588,14 +907,36 @@
       ]
     },
     {
+      "title": "한올바이오파마 박승국 대표 \"두 항체 중 ‘바토클리맙’을 먼저 개발한 이유\"",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336808",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-17T21:00:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "임상1상"
+      ]
+    },
+    {
+      "title": "글로벌 보건의료 R&D의 숨은 장벽…계약 협상부터 IP 귀속까지",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336807",
+      "source": "약업신문",
+      "region": "국내",
+      "published": "2026-12-17T21:00:00+00:00",
+      "category": "개발·연구",
+      "matched_keywords": [
+        "기술이전"
+      ]
+    },
+    {
       "title": "국내 디지털헬스 9조 시장 돌파… \"기술 개발 넘어 판로·생태계로 승부할 때\"",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336804",
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-17T21:00:00+00:00",
-      "category": "품질관리(QC/QA)",
+      "category": "공통·규제",
       "matched_keywords": [
-        "품질관리"
+        "식약처"
       ]
     },
     {
@@ -606,7 +947,7 @@
       "published": "2026-12-17T20:47:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "신약개발"
+        "파이프라인"
       ]
     },
     {
@@ -678,17 +1019,6 @@
       ]
     },
     {
-      "title": "조아제약, 어린이 변비약 '조은아이푸푸시럽' 출시",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336797",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-17T09:31:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "제형"
-      ]
-    },
-    {
       "title": "휴온스랩, 인간 히알루로니다제 '하이디자임주' 품목허가…첫 독자 개발 성과",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336796",
       "source": "약업신문",
@@ -696,7 +1026,7 @@
       "published": "2026-12-17T09:26:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "제형"
+        "비임상"
       ]
     },
     {
@@ -707,18 +1037,7 @@
       "published": "2026-12-17T08:36:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "후보물질"
-      ]
-    },
-    {
-      "title": "[약업분석] 현대바이오사이언스, 3분기 순손실 237억원으로 확대",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336790",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-17T06:33:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
+        "임상2상"
       ]
     },
     {
@@ -740,7 +1059,7 @@
       "published": "2026-12-17T06:23:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "신약개발"
+        "R&D"
       ]
     },
     {
@@ -751,7 +1070,6 @@
       "published": "2026-12-17T05:59:43+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "신약개발",
         "R&D"
       ]
     },
@@ -761,9 +1079,9 @@
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-17T05:58:00+00:00",
-      "category": "품질관리(QC/QA)",
+      "category": "생산·GMP",
       "matched_keywords": [
-        "품질관리"
+        "GMP"
       ]
     },
     {
@@ -774,18 +1092,7 @@
       "published": "2026-12-17T05:37:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "후보물질"
-      ]
-    },
-    {
-      "title": "OTC ‘타이레놀’+‘나프록센’ 美서 일제 발매 돌입",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336783",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-17T05:27:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "FDA"
+        "임상2상"
       ]
     },
     {
@@ -794,9 +1101,9 @@
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-17T04:39:00+00:00",
-      "category": "개발·연구",
+      "category": "생산·GMP",
       "matched_keywords": [
-        "신약개발"
+        "GMP"
       ]
     },
     {
@@ -822,25 +1129,14 @@
       ]
     },
     {
-      "title": "“대표 논문 7800회 인용” 차바이오텍 윤석환 상무, 세계 상위 0.1% 연구자 선정",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336780",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-17T03:11:00+00:00",
-      "category": "품질관리(QC/QA)",
-      "matched_keywords": [
-        "품질관리"
-      ]
-    },
-    {
       "title": "‘엔플론시아’ RSV 사용대상 플러스 EU서 승인",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336779",
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-17T02:35:00+00:00",
-      "category": "개발·연구",
+      "category": "공통·규제",
       "matched_keywords": [
-        "임상3상"
+        "EMA"
       ]
     },
     {
@@ -873,7 +1169,7 @@
       "published": "2026-12-17T01:43:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "신약개발"
+        "비임상"
       ]
     },
     {
@@ -882,9 +1178,9 @@
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-17T01:40:00+00:00",
-      "category": "품질관리(QC/QA)",
+      "category": "생산·GMP",
       "matched_keywords": [
-        "품질관리"
+        "GMP"
       ]
     },
     {
@@ -893,9 +1189,9 @@
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-17T01:07:00+00:00",
-      "category": "개발·연구",
+      "category": "생산·GMP",
       "matched_keywords": [
-        "파이프라인"
+        "제조공정"
       ]
     },
     {
@@ -906,18 +1202,7 @@
       "published": "2026-12-17T01:06:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "후보물질"
-      ]
-    },
-    {
-      "title": "HK이노엔 ‘케이캡’,유럽 47개국 ‘깃발’..최대 시장 ‘4조원’ 유럽 뚫었다",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336769",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-17T00:51:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "품목허가"
+        "비임상"
       ]
     },
     {
@@ -932,17 +1217,6 @@
       ]
     },
     {
-      "title": "메타비아, 'DA-1726' 임상 1상 추가 분석 결과 'MASH-TAG 2027' 구두 발표",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10N0hudWNoRjBMRmRpdjhBa2ZleFJ1Y1hBSjM0VVE5UUhENy14MFZtVU13dnVYZ0h1d2U3UHo2bTFya19POUJEZjg1NjR4SW9oR0p0WTlodUFHZUxmZFc5cHhVYUdlcENtUjlEMw?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-17T00:41:37+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
-      ]
-    },
-    {
       "title": "JW중외제약, 우주 미세중력·AI 결합 신약개발 착수",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336766",
       "source": "약업신문",
@@ -954,17 +1228,6 @@
       ]
     },
     {
-      "title": "로킷헬스케어·로킷제노믹스, 장수유전자 한·미 원천특허 7건 출원 완료",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336764",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-17T00:17:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "파이프라인"
-      ]
-    },
-    {
       "title": "셀트리온, 브라질서 ‘아이덴젤트’ 출시…안과질환 사업 포트폴리오 확대",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336763",
       "source": "약업신문",
@@ -972,29 +1235,7 @@
       "published": "2026-12-17T00:14:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "제형"
-      ]
-    },
-    {
-      "title": "바이오비쥬, 피부 바이오마커 기반 국책과제 참여",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336759",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T23:37:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "제형"
-      ]
-    },
-    {
-      "title": "바이오드, 동물용 백신 사업화 성과로 중기부 장관상 수상",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336758",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T23:27:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "기술이전"
+        "바이오시밀러"
       ]
     },
     {
@@ -1003,9 +1244,9 @@
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-16T23:18:00+00:00",
-      "category": "품질관리(QC/QA)",
+      "category": "생산·GMP",
       "matched_keywords": [
-        "품질관리"
+        "GMP"
       ]
     },
     {
@@ -1020,17 +1261,6 @@
       ]
     },
     {
-      "title": "\"프로티나, AI 신약개발 핵심 병목 해결…바이오파운드리 수주 경쟁력 부각\"",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336752",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T22:50:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "후보물질"
-      ]
-    },
-    {
       "title": "큐리옥스, “고객군 확장-협력 단계 진전”",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336751",
       "source": "약업신문",
@@ -1039,17 +1269,6 @@
       "category": "개발·연구",
       "matched_keywords": [
         "CRO"
-      ]
-    },
-    {
-      "title": "비만치료제 열풍 속 다시 부상하는 항암제…2027년 신약개발 키워드는",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336747",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T21:00:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "후보물질"
       ]
     },
     {
@@ -1064,14 +1283,14 @@
       ]
     },
     {
-      "title": "로슈 ‘룬수미오’ 골수종 64% 3년차 무진행 유지",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336743",
+      "title": "비만치료제 열풍 속 다시 부상하는 항암제…2027년 신약개발 키워드는",
+      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336747",
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-16T21:00:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "임상3상"
+        "임상1상"
       ]
     },
     {
@@ -1126,18 +1345,7 @@
       "published": "2026-12-16T20:59:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "파이프라인"
-      ]
-    },
-    {
-      "title": "제네릭 약가 인하 속 개량신약 셈법...승부처는 '단독 지위'",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pUWRfY1JGY0Ixdmt3RHpMYVJ0MVRULW1IRjFSaFdVY0tPd3dodjI5a0o3SzRpWXhXcHk3YW43akE5V3pVUVlNSjFpVDRrR3ByR2lVZ0VKMHNQSlhOTnE4TFFNLUI4bENpdEg1Mg?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-16T20:58:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "개량신약"
+        "비임상"
       ]
     },
     {
@@ -1146,9 +1354,8 @@
       "source": "팜뉴스",
       "region": "국내",
       "published": "2026-12-16T20:56:00+00:00",
-      "category": "개발·연구, 품질관리(QC/QA)",
+      "category": "품질관리(QC/QA)",
       "matched_keywords": [
-        "임상2상",
         "품질관리"
       ]
     },
@@ -1164,17 +1371,6 @@
       ]
     },
     {
-      "title": "셀트리온, 자가면역질환 신약 'CT-P77' 비임상 첫 공개…\"유효성·안전성 입증\"",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQanJKMllzcDF5ZXN4T0h0NUFtTnd0MEk0QVdVeHhFRTRpNmt0dmVZU1hDX3EyZXc3QkhEeTVwTUpYaUhIZWVBaDh1RFVfWTIxM1lqeTN3d1BndTFucjFKU2dWWnpVOEo2bHA3SQ?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-16T13:25:41+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "비임상"
-      ]
-    },
-    {
       "title": "압타바이오, 급성·만성 신장질환 임상 성과 확보…JPM서 패키지 기술수출 추진",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336739",
       "source": "약업신문",
@@ -1182,7 +1378,7 @@
       "published": "2026-12-16T05:56:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
-        "파이프라인"
+        "비임상"
       ]
     },
     {
@@ -1205,50 +1401,6 @@
       "category": "개발·연구",
       "matched_keywords": [
         "임상1상"
-      ]
-    },
-    {
-      "title": "온코닉테라퓨틱스 ‘자큐보’, 중국 NMPA 헬리코박터 제균요법 품목허가 접수",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336732",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T04:31:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "파이프라인"
-      ]
-    },
-    {
-      "title": "FDA, 노바티스 쇠그렌 증후군 표적 치료제 승인",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336728",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T04:14:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "임상3상"
-      ]
-    },
-    {
-      "title": "넥스아이, 'NXI-201' 국가신약개발사업 우수과제 선정",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336727",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T03:26:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "비임상"
-      ]
-    },
-    {
-      "title": "지아이이노베이션, ‘JP모건 헬스케어 콘퍼런스’ 공식 초청…글로벌 기술수출 성과 창출 본격화",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336726",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T03:24:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "파이프라인"
       ]
     },
     {
@@ -1285,17 +1437,6 @@
       ]
     },
     {
-      "title": "포도테라퓨틱스, 셀트리온과 항암 신약 후보물질 효능평가 연구용역 계약 체결",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336720",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T03:03:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "비임상"
-      ]
-    },
-    {
       "title": "씨알에스큐브, 에베레스트 그룹 PEAK Matrix 평가서 ‘리더’로 선정",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336718",
       "source": "약업신문",
@@ -1312,9 +1453,9 @@
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-16T02:57:00+00:00",
-      "category": "개발·연구",
+      "category": "공통·규제",
       "matched_keywords": [
-        "파이프라인"
+        "실사"
       ]
     },
     {
@@ -1347,7 +1488,7 @@
       "published": "2026-12-16T02:09:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "식약처"
+        "가이드라인"
       ]
     },
     {
@@ -1444,20 +1585,9 @@
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-16T01:13:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "임상3상"
-      ]
-    },
-    {
-      "title": "식약처, 프로포폴·ADHD 치료제 안전사용기준 강화…오남용 차단",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336695",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T01:03:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "식약처"
+        "EMA"
       ]
     },
     {
@@ -1469,17 +1599,6 @@
       "category": "품질관리(QC/QA)",
       "matched_keywords": [
         "불순물"
-      ]
-    },
-    {
-      "title": "퇴장방지의약품 부작용 피해구제 기본부담금 면제 2년 연장",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336687",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-16T00:44:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "식약처"
       ]
     },
     {
@@ -1505,28 +1624,6 @@
       ]
     },
     {
-      "title": "흘러내림 줄인 '겔' 제형 일반약 확산…두피·피부·관절 등 환부별 맞춤 적용",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyc25HX2gzQ20zT2I0enNlZHI2SUJCUDhCSHlybUNUUTJ3ZkQtbWRFSlZucHZEMUlxa1M4cE9HMl80NWhyU3VndTdpX1loVWhHRDRPM0pQTldxcW1ucTl4WGpBZ0xvWFlHRHNLQg?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-15T23:51:32+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "제형"
-      ]
-    },
-    {
-      "title": "큐리언트 '모카시클립',트로델비 병용 첫 환자 투약…ADC 병용 시너지 검증",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336682",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-15T23:44:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "비임상"
-      ]
-    },
-    {
       "title": "[독일 싸토리우스 탐방③] 로봇과 함께 만드는 바이오 필터…다크팩토리로 향하다",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336681",
       "source": "약업신문",
@@ -1549,17 +1646,6 @@
       ]
     },
     {
-      "title": "국산 CAR-T 급여 시대...소아 급성골수성백혈병 치료제 개발 과제",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNUZMTE5kZml0YWFsMjg5bUZRUnduVUczV29GVzlXeGRBZm1WcjBqeXRrNWtkY1B1eExVTmNVbVBPV2J4RG9ueDlKVlBYWUJBclRJQ29QWjFjOHM3TW5qWVhnWmZ3d21RUFRVSg?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-15T20:55:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
-      ]
-    },
-    {
       "title": "ICH Releases Two Draft Guidelines for Public Consultation to Support Medicine Safety - ICH",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SRHVFaHd6TU9MaVN3Q1NqckxiRFFtUUV1SVZ6RWtIcFdmd2NMLWloUGxaMXZaaDI4bUJSSVZpbFU2UFJpSXZRYlBJM1FzTk1yekxERHpjVGR5bnRrUzMzVXZ3SldJMkkyWlVQVg?oc=5",
       "source": "ICH",
@@ -1568,6 +1654,17 @@
       "category": "공통·규제",
       "matched_keywords": [
         "quality",
+        "guideline"
+      ]
+    },
+    {
+      "title": "Q14 – Analytical Procedure Development - ICH",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKVUJPcE9rejR4RlBMYlMxZlUtVTFOd1RyMVB3NTdWRng0UXhWVU85ZG81UGZDeUd4WDd4SlkwNTlrR2tkSVE?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-12-15T15:10:55+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
         "guideline"
       ]
     },
@@ -1660,28 +1757,6 @@
       ]
     },
     {
-      "title": "\"수술 없이 찢어진 어깨 힘줄 재생 도전\" 테고사이언스 ‘TPX-115’ 국내 3상 돌입",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336661",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-15T06:27:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "임상2상"
-      ]
-    },
-    {
-      "title": "머스트바이오 \"셀트리온과 난치성 고형암 공략…종양 안에서 T세포 늘린다\"",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336659",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-15T06:04:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "임상1상"
-      ]
-    },
-    {
       "title": "엘앤씨바이오, 성남 제4공장 식약처 변경허가 획득…월 14만 개 이상 생산 기반 확보",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336655",
       "source": "약업신문",
@@ -1711,7 +1786,7 @@
       "published": "2026-12-15T03:04:00+00:00",
       "category": "생산·GMP",
       "matched_keywords": [
-        "GMP"
+        "제조시설"
       ]
     },
     {
@@ -1726,17 +1801,6 @@
       ]
     },
     {
-      "title": "만성 손 습진 치료제 12~17세 연령대 플러스",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336649",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-15T02:57:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "고시"
-      ]
-    },
-    {
       "title": "머크&컴퍼니 경구 PCSK9 저해제 EU 승인권고",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336648",
       "source": "약업신문",
@@ -1745,39 +1809,6 @@
       "category": "공통·규제",
       "matched_keywords": [
         "EMA"
-      ]
-    },
-    {
-      "title": "K-MELLODDY, 16일 성과교류회 개최…2단계 고도화 추진",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336646",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-15T01:41:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "임상1상"
-      ]
-    },
-    {
-      "title": "휴온스메디텍, ‘프리미엄 9핀 니들’ 중국 모조품 대상 기업 승소",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336643",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-15T01:34:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "고시"
-      ]
-    },
-    {
-      "title": "큐로셀, 美 혈액학회서 '림카토' 임상 2상 장기 추적 결과 발표",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXUTF0OG5OZ05yVVluZHlKbks5MnR1S19ENGlVb2dJcXFHSVFBeHFmZkQ3R0hXVzd5dzVMUU41RV95bkNGU3hnekUtYndCclVQbjd3YjI5NDV4NWxnT0NPQzFkSG9DZ2hETVZWeA?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-15T01:01:14+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
       ]
     },
     {
@@ -1803,17 +1834,6 @@
       ]
     },
     {
-      "title": "현대바이오 '페니트리움',골전이 평가항목 추가 전립선암1상 IND 변경 완료",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336627",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-15T00:33:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "임상1상"
-      ]
-    },
-    {
       "title": "마티카바이오랩스-큐어닉스, 바이오의약품 품질시험법 개발 협력",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336626",
       "source": "약업신문",
@@ -1832,7 +1852,7 @@
       "published": "2026-12-15T00:24:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "고시"
+        "가이드라인"
       ]
     },
     {
@@ -1858,17 +1878,6 @@
       ]
     },
     {
-      "title": "미메틱스, 스케일업 팁스 특화형 선정…음압 피부 패치 상용화기술 개발",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336615",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-14T23:20:00+00:00",
-      "category": "생산·GMP",
-      "matched_keywords": [
-        "제조공정"
-      ]
-    },
-    {
       "title": "[약식동원] 잎 안쪽의 투명한 속살 알로에 겔",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336262",
       "source": "약업신문",
@@ -1877,6 +1886,17 @@
       "category": "품질관리(QC/QA)",
       "matched_keywords": [
         "규격"
+      ]
+    },
+    {
+      "title": "Q4B Annex 9 – Tablet Friability General Chapter - ICH",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pVE5hQ1pEc0F3OHNCeXZxVHpRQ3N2T0VuOGRFUGllNkpkSVZmSmVJSGREU1J5NkQybnpLdHJ5OWZpdkxjcDB2NEw1RnBCOUFI?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-12-14T21:27:49+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "guideline"
       ]
     },
     {
@@ -2478,28 +2498,6 @@
       ]
     },
     {
-      "title": "프로티나·지아이이노베이션, 항체 신약 파이프라인 공동개발 계약 체결",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VLVBmMjRRN1h5NzRya1ZidXR2MWpLWDBDS3RNeXFlcW4wWFRQc282cXBVZlFqTzBsMElsZTc5MWRpUklwMGxuTnlrS0NueXBFcTVXal9fVC12RWlqOVhXaWxVZ2ZDOTN0WkU3Rg?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-10T01:20:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "파이프라인"
-      ]
-    },
-    {
-      "title": "메드팩토, 뼈질환 치료제 후보물질 ‘MP2021’ 美 특허 취득",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4taFgtZXlobHF4bGc5UWJtSFY4b0dCa2VYeVhGRzNSQ3dHUVhtUmlHY0syZ2VmdmpVY1pldUxiZGRfaUVfd1ZlcFNVQlpXNWJYRjlZVi1ZZVRRR2haZEdBMG9PQ0M2dGQxb1lJRA?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-10T00:55:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "후보물질"
-      ]
-    },
-    {
       "title": "로킷헬스케어-로킷아메리카, NMN 원료부터 완제품까지 제3자 시험기관 검증",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336429",
       "source": "약업신문",
@@ -2597,17 +2595,6 @@
       "category": "공통·규제",
       "matched_keywords": [
         "guideline"
-      ]
-    },
-    {
-      "title": "한미약품,북경한미 특별감사 결과 발표..지배구조 개편-경영 정상화 추진",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336399",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-09T08:51:00+00:00",
-      "category": "품질관리(QC/QA)",
-      "matched_keywords": [
-        "회수"
       ]
     },
     {
@@ -2831,11 +2818,11 @@
       ]
     },
     {
-      "title": "휴온스엔, 가톨릭대 의대와 관절 건강 기능성 소재 MOU·기술이전 계약",
+      "title": "휴온스엔, 가톨릭대 의대와 관절 관련 소재 MOU·기술이전 계약",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zRnFjTk5RVHJlQ2ZzZ28wdHJFd1c3WjZWbUJPM25MNTBnenNqX0ttRTYycG9UdG40ZXpuWVlmbHlMZVpUWV9oc2hFOVdjb1hxYzUzQW9RSGUzbmNoUWRZVEhuR1NocXAxMGQ1Sg?oc=5",
       "source": "팜뉴스",
       "region": "국내",
-      "published": "2026-12-08T07:49:35+00:00",
+      "published": "2026-12-08T08:00:00+00:00",
       "category": "개발·연구",
       "matched_keywords": [
         "기술이전"
@@ -2919,17 +2906,6 @@
       ]
     },
     {
-      "title": "파마재니스텍 홍성창 대표, '활성산소 양면성의 핵심 메커니즘' 출간",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336297",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-08T00:34:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "가이드라인"
-      ]
-    },
-    {
       "title": "큐앤비스 \"임상시험 안전성 보고, 7일·15일 시계는 멈추지 않는다\"",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336298",
       "source": "약업신문",
@@ -2982,17 +2958,6 @@
       "category": "개발·연구",
       "matched_keywords": [
         "R&D"
-      ]
-    },
-    {
-      "title": "“다시 열리는 천연물 신약 시대” 비체담, 푸에라린 비임상서 경구 흡수율 15배 높였다下",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336281",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-07T21:00:00+00:00",
-      "category": "생산·GMP",
-      "matched_keywords": [
-        "원료의약품"
       ]
     },
     {
@@ -3273,17 +3238,6 @@
       ]
     },
     {
-      "title": "한슨 웨이드, 인천서 RNA·CNS 신약개발 국제 서밋 개최",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PQ2llVXNkdUxoTnVQZ1FnZEY3TTktSzJnSTFUSEQxR1A2c0hTa2RaelFyMGVfQ2FtVGRNVjhmSEdGbDROQXdmN1BZOUlMbmJkS1RPNWtEckxGTmF4YnNYU0dPclhYWDFPU2wxSQ?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-04T08:00:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
-      ]
-    },
-    {
       "title": "\"단순 결합력으론 불가\"...식약처, ADC·올리고 '품질 보완' 기준 공개",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hRmYtYUNCQndpWXo4eENUa0MwOWNyYmxGZVJNczkyQ0RxNkhaTXNLVTI3Smpxb09rUVFoenZSNmVnUms0clNLLTk2ZThINzdCaU5qZlNWQjQydVgtVWx3Y3l2dDVwcDVTQVF2ag?oc=5",
       "source": "팜뉴스",
@@ -3314,17 +3268,6 @@
       "category": "생산·GMP",
       "matched_keywords": [
         "CMO"
-      ]
-    },
-    {
-      "title": "알테오젠, 무역의 날 ‘1억불 수출의 탑’ 수상",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336182",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-04T06:45:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "바이오시밀러"
       ]
     },
     {
@@ -3394,6 +3337,17 @@
       ]
     },
     {
+      "title": "ICH E6(R3) Module 4.1 Publication",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03QnlYNDRRTUcyRmR5V2dZQ0hFMnhUM0VnQUZ1TVNNNWU4NXBMdE9aenVxeHBIVHlXOTN6RnEwTG43RWVuMDJGZHhMTzNTME9fTWhhOWw2U0JhWHVIZlBBcFJzWF9iWlpPMTFiZGhQRGdqXzdZTnRPdU1QWQ?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-12-03T17:49:59+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "inspection"
+      ]
+    },
+    {
       "title": "식약처, 마약류 감시 공무원 역량 강화…내년 통합감시시스템 가동 대비",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336142",
       "source": "약업신문",
@@ -3456,7 +3410,7 @@
       "published": "2026-12-03T03:18:00+00:00",
       "category": "생산·GMP",
       "matched_keywords": [
-        "제조시설"
+        "무균"
       ]
     },
     {
@@ -3479,17 +3433,6 @@
       "category": "생산·GMP",
       "matched_keywords": [
         "CMO"
-      ]
-    },
-    {
-      "title": "‘키트루다’ 이어 '옵디보'도 바이오시밀러 경쟁..삼바에피스·셀트리온 합류",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=336102",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-03T00:32:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "바이오시밀러"
       ]
     },
     {
@@ -3553,9 +3496,9 @@
       "source": "약업신문",
       "region": "국내",
       "published": "2026-12-02T21:00:00+00:00",
-      "category": "개발·연구",
+      "category": "품질관리(QC/QA)",
       "matched_keywords": [
-        "바이오시밀러"
+        "시험법"
       ]
     },
     {
@@ -3614,6 +3557,28 @@
       ]
     },
     {
+      "title": "26-07-27 Module 5.1 Transcript - ICH",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdjdta0x0RUJGX1JDTE1mbTY4OHZoNUJERUVQZDg3NmpUZHBVN0tWOE0ySkZnSGhGZVcwM1dwVlNNQUVFdVlNYWNHdWxGOFp6cXBHa1V2dTZXSzhqLTVsa0QtWGJ4QmFsOEg2Y2R3QXk5SWZXdzVVRUY4NUdDRTg?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-12-02T06:51:06+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "inspection"
+      ]
+    },
+    {
+      "title": "Q1 – Stability Testing of Drug Substances and Drug Products - ICH",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdk40bGdxeDNHeDkxQWt0Z2Z4eWlYcWk2ekZaMzBLLU1VdVRWN1Q1cW9fekE0bnBxRWdDbTJ5X185R0RSR2FnYmFHeDRtRW1VWUpZMHRHaVdIdm1TZWs5bXduVVpLd2h3V2dzc001Nk96OW1WTER1eUR0MFlSSEQydGNZX1JCUHl4QVNsT0dkajZQaC1xVUVvTw?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-12-02T06:04:50+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "guideline"
+      ]
+    },
+    {
       "title": "큐라펄스, ‘2026 대한민국발명특허대전’ 중소기업중앙회장상 수상",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=336055",
       "source": "약업신문",
@@ -3621,7 +3586,7 @@
       "published": "2026-12-02T05:36:00+00:00",
       "category": "품질관리(QC/QA)",
       "matched_keywords": [
-        "규격"
+        "시험성적서"
       ]
     },
     {
@@ -3633,18 +3598,6 @@
       "category": "공통·규제",
       "matched_keywords": [
         "guideline"
-      ]
-    },
-    {
-      "title": "현대약품, SMARCA2 저해 항암 후보물질 KDDF 비임상 과제 선정",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PNVMzT1lMRDhOU2VmQjhUaUJTN25RVXQ4RW4xTnBOZUJVMmFobHZRNzBxbFpNNUJoeUV5Qm13OTZmN0RTX2tCdVFjQU1CTS1PenpQcGlaTGJjMmk3bWxGbXg2R190dDlfMzlVUA?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-12-02T02:05:09+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "후보물질",
-        "비임상"
       ]
     },
     {
@@ -3678,6 +3631,17 @@
       "category": "생산·GMP",
       "matched_keywords": [
         "cGMP"
+      ]
+    },
+    {
+      "title": "M1 – MedDRA Points to Consider - ICH",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oT1JhNVFuM2htZ0xVWXVwMV91SkdrT3N1aVpiaVpyN0VrWTBGai0tRmxBODRIOE1oTEZsQnVMcWJXYWhCRjliRmU0Q25saTRYa1dhbFhlOXQyenFW?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-12-02T00:46:53+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "guideline"
       ]
     },
     {
@@ -3722,17 +3686,6 @@
       "category": "생산·GMP",
       "matched_keywords": [
         "DMF"
-      ]
-    },
-    {
-      "title": "M13C – Bioequivalence for Immediate-Release Solid Oral Dosage Forms: Highly Variable Drugs, Narrow Therapeutic Index Drugs and Complex Study Designs - ICH",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12b3lTanBXcXc2d2JXclE3ZVNKWWVWbjQta2tVUmEyVW5DWkpPWE91c2NNdEF3Nzh2WDZxMVp4RDM0SkpyV2RwVUxuNkhPN0FaNHNObnJaT09LTV9EU2ZZ?oc=5",
-      "source": "ICH",
-      "region": "해외",
-      "published": "2026-12-01T23:42:28+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "guideline"
       ]
     },
     {
@@ -3927,6 +3880,17 @@
       ]
     },
     {
+      "title": "Quality Risk Management as Part of Supply Chain Control - ICH",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeVMzZVpJRW1BRHpVUEw5RjJHdnhQakFDS04ybWRrOFc3Tk1kVDJ2Y184ZlVXbHBKWjJMc2JFcHJvMF9hbHVuVVM5cm1LZlVHa19uWmhQMGFzazA5SHVkWkctTW9wRlBXZ1R1Qnp0bXlUTC1hMnpmNEs5ejg2aEU0VnJkeHRodWVxUTVvS2RKUUl0ZUdVMmk3cE1lQ1FDYWY0VWxR?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-12-01T20:57:40+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "quality"
+      ]
+    },
+    {
       "title": "PowerPoint 演示文稿 - ICH",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdk9EcmE0aFVHWWFycmRUcEZnWFJjbG15ZTl1TmRlY2xlYy16WXVacnhvazZGMTJWVndzQmU5Y1ZhR19DV0RSckhhMzU2UThDRHNRLU1Nd3JWd2U5TnI3T1ZCOVc5amktdTY1RjJUVElWNG5meFZqRVl6RjJXUmxiTEpWOGM5SS1KRTFoNFpoOHFUNDVyTDEw?oc=5",
       "source": "ICH",
@@ -3947,7 +3911,6 @@
       "published": "2026-12-01T20:47:39+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "GMP",
         "inspection"
       ]
     },
@@ -4257,25 +4220,14 @@
       ]
     },
     {
-      "title": "로킷헬스케어, 초개인화 뇌 건강 솔루션 ‘AI 브레인 롱제비티’ 이달 출시",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=335975",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-01T04:11:00+00:00",
-      "category": "개발·연구",
+      "title": "Q3D(R3) – Maintenance of the Guideline for Elemental Impurities - ICH",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10Z28xay1fS0lfUFJ1Z2JhcFZPTjVzM0VBZTR5WG9MdmlUbDQ3VWlNQXZUa0VzTlNVNmRxSVJ4dzUzSTZpcW0yOXduaE5Gc1pUbEk5Y180VnF2Y1h3QnM0andn?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-12-01T11:35:26+00:00",
+      "category": "공통·규제",
       "matched_keywords": [
-        "R&D"
-      ]
-    },
-    {
-      "title": "GE헬스케어, RSNA 2026서 정밀의료 신기술 40여개 공개",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=335959",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-12-01T02:20:00+00:00",
-      "category": "생산·GMP",
-      "matched_keywords": [
-        "위탁생산"
+        "guideline"
       ]
     },
     {
@@ -4334,17 +4286,6 @@
       ]
     },
     {
-      "title": "대웅제약, 오픈이노베이션 기반 '디지털융합의약품' 개발 추진",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tcEFOWXo0V0FNRTJGOVdITXlKbEZFM1phb2R0ZFZOSHJjT1doc2dEbEJhNnhkdldZdlZLQjZ3OVFNcmdHaERmRTdLWnRIX2pRM1Y4MjBibGp5ZTNDMFRRaGtZT3M1bGdqaTB3bg?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-11-30T08:00:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
-      ]
-    },
-    {
       "title": "삼일제약, 베트남 공장 'S1 Plant' 생산 점안제 식약처 품목 허가 획득",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11MzkzUlp1OHpHQmlxY1VIRFVVc3dvcUtjbUNIODJNMG9iRFNQcUloOV8zd3dwalBIMnc5aEFhd0hPZm5USnN5NG9CVHhlNmZXZDVMX0l5T3lGZG52VEZlWkM3YUpPYVhMblN2bA?oc=5",
       "source": "팜뉴스",
@@ -4367,17 +4308,6 @@
       ]
     },
     {
-      "title": "신라젠-국가신약개발사업단 ‘SJ-650’ 국가신약개발사업 과제 협약 체결",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbktaVk02OHRlVkRod1VDS0RTY1J1Y2FfdWFhei0yUVo2UlFFUHpmc0J1Z1JTMktJTlBVRVU5cXVMUVI3UVZmSUZCVHdGUWllQ09SZlVVWnJWUjFZNlhuQzFJMjNNQU9RcXBITQ?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-11-30T02:29:11+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
-      ]
-    },
-    {
       "title": "츌립앤사이언스,코스맥스와 화장품 소재 연구..압타머 기술 영역 확대",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=335893",
       "source": "약업신문",
@@ -4386,17 +4316,6 @@
       "category": "개발·연구",
       "matched_keywords": [
         "라이선스아웃"
-      ]
-    },
-    {
-      "title": "삼양바이오팜, 낭포성 섬유증 RNA 치료제 개발 착수",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBycmlUZTZzSzVGT3E4dFZwQWxRVl80ajA1TnphQmVRZk40U0g5WlFYdlJ6VDBDc1ZlYUUxa1RqaS1NMVFDVUh3UWlDODE3Z0RDU2NVX1UyT0xnR1lBNHRxMDN1b082NXBXT2FvaA?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-11-29T23:31:03+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
       ]
     },
     {
@@ -4463,17 +4382,6 @@
       "category": "공통·규제",
       "matched_keywords": [
         "고시"
-      ]
-    },
-    {
-      "title": "엔비피헬스케어, MASH 신약 국책과제 선정...임상 2상 정조준",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLdk4xQWt0d2FMOGZSVUlJSU80VnJxaVl2Tk1Ld3gzQ2tzS25TaC12bk5ITjZCYWxodkg3QkhuVEhieGhDRFdYQ3MxeWpITE1lUlRKZTRIZmcyQU5wNDRKZ0RCNzN4SXZLX2NSNA?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-11-27T08:00:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
       ]
     },
     {
@@ -4621,17 +4529,6 @@
       ]
     },
     {
-      "title": "한미사이언스 더마 브랜드 'ADESII', 이중 제형 '미라클 퍼플 앰플' 출시",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ta0NubTgxYWc5MXgwcHVRcGlFR3djc2Y3cG1GZlFWV3BjcFZzYmN3b2lYTGtRb0QxNXJ2R0ExZ244NC11ZVYxc1E4LXFtVm0yM3hCWklvN2dMVmpuaFVTMTR4bU0yVms2YUNiLQ?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-11-25T08:00:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "제형"
-      ]
-    },
-    {
       "title": "\"접근성 확대보다 안전이 먼저\"…일반약 관리 강화·국가 책임 확대 촉구",
       "link": "https://www.yakup.com/news/index.html?mode=view&nid=335701",
       "source": "약업신문",
@@ -4765,29 +4662,6 @@
       ]
     },
     {
-      "title": "지씨셀 CAR-NK 후보물질 'GCC2005', 국가신약개발사업 임상 과제 연속 선정",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kZzhJb0xmNHEya0trUmZRbDBhVkNxUmgzclI3SUhqUnc1N2ZzMzJGNExGaEFOWW5fTXduc25XVXl3dzJYNWM4Vlg1UzhMNGc5OU5WaUstQUtDR0lKVEMzM25wTTF2YnlRZjc3Sg?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-11-23T08:00:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발",
-        "후보물질"
-      ]
-    },
-    {
-      "title": "아이진, 국가신약개발사업단 '신약기반 확충 연구' 과제 협약 체결",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qcXMzX1RlM1VOVm92ZE45LTJtd1RLOVM5TGRCbjJVdW1vMzVNNUt2bWNyb1dwLV83X0xBQnFZTEVVWkh1TmxvclRERjFhMVAyMk9Ma20yeDFFcmt6aENIZ3BsNHFkSkx0SDM3UA?oc=5",
-      "source": "팜뉴스",
-      "region": "국내",
-      "published": "2026-11-23T08:00:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "신약개발"
-      ]
-    },
-    {
       "title": "아리바이오 'AR1001', 글로벌 3상 단독군 성공…경구 치매약 '청신호'",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rVmFTMnh4Sjg3NnAtTTVFcTVYUjRNQkdEci13dE5jSjRwMjl2elc1MGMyQ2ZuVXZmTEt6YXZ0N2ZuVF9Vc1dHM1UtNzFtY19TYUp1Mm5yOFBMRnFRbi1MaXhQZFVNMzFla3RDcQ?oc=5",
       "source": "팜뉴스",
@@ -4898,50 +4772,6 @@
       ]
     },
     {
-      "title": "미국,중국 바이오산업 글로벌 지배력 확대 우려..‘경고 발령’",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=335503",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-11-20T00:15:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "라이선스아웃"
-      ]
-    },
-    {
-      "title": "'바이오 인재양성소' SNU제약바이오인력양성센터, 3년간 6061명 길렀다",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=335493",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-11-19T21:00:00+00:00",
-      "category": "품질관리(QC/QA)",
-      "matched_keywords": [
-        "품질보증"
-      ]
-    },
-    {
-      "title": "SK바이오사이언스, AI로 백신 수율 분석…롯데바이오로직스, ADC 밸류체인 확장",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=335498",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-11-19T21:00:00+00:00",
-      "category": "생산·GMP",
-      "matched_keywords": [
-        "무균"
-      ]
-    },
-    {
-      "title": "Key Outcomes of ICH 53 Assembly in Prague - ICH",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9udi04NTFZMkFmT0dJWklpSEVJRHZFWTh0MkR2T29pcE1NZkFfWTRIMGJ3OEZhWF8xd0lObnVwTEFpRjM2cFYtY295ZUtiLUExT2JFd3VBS2lYZVJmaVo4ZWotUkc1MnoyZ3c?oc=5",
-      "source": "ICH",
-      "region": "해외",
-      "published": "2026-11-19T08:00:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "guideline"
-      ]
-    },
-    {
       "title": "Key Outcomes of Biannual ICH Assembly Meeting in Prague",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSUU0dnQwV2NaT2xJeEN5Q29lR25ZM0w2OF9RRlBmUENMWkF2aFAxUWpoN1RYMXVSNU9sTnhFR2E1Vk01RlpYQ3RGbUs1SlFDZURFbkZqZGw2RUxrMnFSU1pwRHhibUV0Yk5YX3hLNWdVbV9Cc2p1U1BJTWtCNDJfR0NUYWRPRlYtUnVSNQ?oc=5",
       "source": "ICH",
@@ -4953,17 +4783,6 @@
       ]
     },
     {
-      "title": "인트론바이오, ‘2026 바이오 유럽’서 글로벌 제약사들과 협력 본격화",
-      "link": "https://www.yakup.com/news/index.html?mode=view&nid=335483",
-      "source": "약업신문",
-      "region": "국내",
-      "published": "2026-11-19T07:47:00+00:00",
-      "category": "개발·연구",
-      "matched_keywords": [
-        "L/O"
-      ]
-    },
-    {
       "title": "STABILITY TESTING OF DRUG SUBSTANCES AND DRUG PRODUCTS Q1 - ICH",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV19CU2h3ZG53cjlaUGMtRG1DTUtLSUhMYzR4dlVOQU9PSy0xdjctZF9lY2N0R3k5aW1PcU50UU1SRkNnV1JpcWpuSHltOTlIdTZDaVF2cWY2ZWNSVGVQZjhLWldZMmoyaWR4SXV1Yzh5OWpOcTlTQmxsVXNreUNDZUpOTWQ5ZklvOWUyS3N3TQ?oc=5",
       "source": "ICH",
@@ -4971,7 +4790,19 @@
       "published": "2026-11-17T08:00:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
+        "GMP",
         "guideline"
+      ]
+    },
+    {
+      "title": "ICH Q1: Stability Testing of Drug Substances and Drug Products Step 4 – to be implemented November 17, 2026 - ICH",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXlDajJjZDZYQkN1TnE3OTJkbHVhRlREWUFBUEFQSkdpZ3VtWlE4T2pxbDd4VXV1R1NZTHdiRnZjWkRUbFlTZnc3Uk85NUR4c3BxNUNkXzJKVG00OG5tbEtQb1pJNGRLZ3hxaEVDRl9HMnVDc0h4SFVpdFZUdmlLVU1B?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2026-11-17T08:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "quality"
       ]
     },
     {
@@ -5030,18 +4861,6 @@
       "published": "2026-10-06T07:00:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "quality"
-      ]
-    },
-    {
-      "title": "Lesson 1 : Conceptual Overview of ICH Quality Guidelines",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0drNlFDekR5UDNEUlVkOEFULTNMWG1hR0NXNHVaZnA3RzlZYVhRLUdQbG1hSU1xODNXdWJYV0d0Qzk5X3BlV1ZtbU5hSWpEdWJSUDR6a2czU2pRUVlkNHJ5U0tQNG93RmliR3l4bDVGZXY3ZHFVNFU4emlwTWxtNG5kNDhCVjFaVE1jVUQwV0FOaFFlMS1uOGdsYnVnY0pad0x4UjBrUVFyR3J2?oc=5",
-      "source": "ICH",
-      "region": "해외",
-      "published": "2026-10-03T02:59:31+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "GMP",
         "quality"
       ]
     },
@@ -5129,7 +4948,17 @@
       "published": "2026-09-17T07:00:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "GMP",
+        "GMP"
+      ]
+    },
+    {
+      "title": "Calendar",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04ejBObzlUbHJQTXRlVm5Ia1RLUDFFV0ZYY0RORlVQTzJWa2xoT3IxUW9xNlFxTUtPTHJuN3EzMUhIUmNJMjJMZi1aWFMxYUIybmFWUjZpWDQ4a1A2Z1F1Yk9na0E4emN0Q1ZReUhsLUpwS3V0WnVVTE5lYzNza2s?oc=5",
+      "source": "PIC/S",
+      "region": "해외",
+      "published": "2026-09-17T07:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
         "inspection"
       ]
     },
@@ -5139,17 +4968,6 @@
       "source": "ICH",
       "region": "해외",
       "published": "2026-09-10T05:47:39+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "inspection"
-      ]
-    },
-    {
-      "title": "26-07-27 Module 5.1 Transcript - ICH",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUtReFpvSmsxY3luTExIRzBENkNjV3lVa2tmWWxPOEpRN3FiOVNRdWJRWVlwVy1Hc3p1VDhGVUR6VHdTbnRuOVFmMmtnM19nT2Vaa3pjanA4RDN5amJEeHhFRjd5X2dxdExtdnRsRllqMTlobUp4SmUtNENJTFhtZzdWWlFGUkl3cGVFSE9HT2VvTUZrdTVr?oc=5",
-      "source": "ICH",
-      "region": "해외",
-      "published": "2026-09-10T04:32:40+00:00",
       "category": "공통·규제",
       "matched_keywords": [
         "inspection"
@@ -5258,17 +5076,6 @@
       "category": "공통·규제",
       "matched_keywords": [
         "GMP",
-        "inspection"
-      ]
-    },
-    {
-      "title": "GUIDELINE FOR GOOD CLINICAL PRACTICE E6(R3) - ICH",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS0JqSGxyUC1rVk82bGo4a1BtTlRuVmZKc1BOV0JIWWZXTlpMTWNGMW5KN3VJdjZSYXN5VmFIbVVoaDNUeG9KaXBIZmdhdUoxT3RXX1pwSnhRYWZNTFBsaU8tZHpCNFlZWEl6ejNaeV9aMG5OSTNHaFVVS3NCLU9tT3NNS3p0R19TYjJ1ZjVFVlpFODNCNnFaRms1R0N3QWY0eDBBOWl0TUN3OTNud2c?oc=5",
-      "source": "ICH",
-      "region": "해외",
-      "published": "2026-06-16T07:00:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
         "inspection"
       ]
     },
@@ -5531,6 +5338,17 @@
       ]
     },
     {
+      "title": "ICH E6(R3) Module 1.3 - ICH",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORnY1R3Zxa3dXS0JlR0EwUjNONENEU0lOTnVtZnF5TG1aSmhxOGZoX1o0X0pzUXBHRDVqOFZRcUJiM2ZuV2N0TDNxNzJVQnVrdzVQQklRN1oxY3pLTlp4RHNGa18wa196SXJpSDZHWHV3M1d4b19LM2NmdmZhSDhwSVhNdDZ5WEtCUENmb0owQnZrZEQtLUE1NFRrQ1BhNkhscXRFdlZHTXdHSmNNZDM0RXY4VnNxQlJsT1MzUkVqRnZ0MXFydDY4T2hNUEViajNaM1QtUXJNTQ?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2025-10-20T21:32:13+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "quality"
+      ]
+    },
+    {
       "title": "ICH Q3E: Guideline for Extractables and Leachables - ICH",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU21XaEJMV0NSMkU0R21tWHNqbC1PNFE0ZWp6UW0wNnpDUzlRWjVPZ0lBMm5kTUJQV0w5bVh5VElfVjQzemhOY2lNRVhTU0pWY1Bfb3pTdC1Ua2tCMVAwWXlhT3NGNFNPV3RhdnQycHZjYVE3X1BoZ3Yxc3lNbWVWYXNKckVPektlbmlxV0pB?oc=5",
       "source": "ICH",
@@ -5542,7 +5360,7 @@
       ]
     },
     {
-      "title": "The ICH M14 Guideline Reaches Step 4 of the ICH Process",
+      "title": "The ICH M14 Guideline Reaches Step 4 of the ICH Process - ICH",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VRnhNZDRjRE1QelNxYjdqT2JaRlVxUEVQZnZiVWRtM1E0MFczZDBkdTFYdUpoT0h3M01NVFdvWnU0NUFkSlNZWjNRT0RzNWNTTi1CalRQLVJSSnc0LWZpSmxEcVhlTHZjTFVXX2Rn?oc=5",
       "source": "ICH",
       "region": "해외",
@@ -5575,17 +5393,6 @@
       "matched_keywords": [
         "GMP",
         "quality",
-        "guideline"
-      ]
-    },
-    {
-      "title": "ICH E2B(R3) Q&As, Implementation Guide, and Appendix I (G) Reach Step 4 of the ICH Process",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmtPNHRiSHVCc1dQRkZ0T3N6V28zVFRhekdYeUozZkhkYm5LN3NoY2tIYk1iaW9tajctczF5QXVOcWkzam9NNXZhNng2LWMzUTlyQVI3V0o3TlUxWnpGVHdwTFJWWC04ZUFBRWt2RlFXTDAzVlZzdjN6T2owRTllNEpvNlFIWkhWQnlKNEJtRXpSSG5XLXdBdA?oc=5",
-      "source": "ICH",
-      "region": "해외",
-      "published": "2025-07-30T07:00:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
         "guideline"
       ]
     },
@@ -5692,6 +5499,17 @@
       ]
     },
     {
+      "title": "Good Clinical Practice – ICH E6(R3) - ICH",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOG9TUWRIcmE1X3A0TExWMXV6YjlTTzlfTGVyMm56VmdHZWh4VFowU21pbXIwMzlrNjJ6dnVoaW5MeVNiQnpDcS1sSVNSYVF3ZFFiYW1DTzJOQVJ1Y1NUTTJ4a1dTRDNiTnNZM3ZWVDd0SjlsR0szWXI3MWlWWkR1Vzc5VkIxTnN5Z2hlTC1TdWI0RTRlc0ZVNTF3V3JNS1JoWlJIWHFVM3c?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2025-01-23T08:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "guideline"
+      ]
+    },
+    {
       "title": "News",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQXzFWZzJsREo5cDZwU2M5d3VUZFpVb3JBWFc1dTRELW9qUERJbE9oVTZqUzVid3ZlY2FpenM1YVRTTHUzYjU3U0w2eFpXNl9nT2VDckI3SUtzVE5MN3F1dWNqMXk0dTMtbFdtOXNjbnpVRzFSRlhXZjRkb2hnX1lVMF81S3ZxZXRQcVdEY05zMDFXcF9s?oc=5",
       "source": "PIC/S",
@@ -5717,7 +5535,7 @@
     },
     {
       "title": "Q9(R1) - ICH",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYV9FTUlUWTRfMzl0WWZ1Z1R3TVQwVEhma2QzbmMtUWd6YmhRcFVHejlQczVzX09xT2NEczNHVUxrNkl4cUtNWF9OUlVaM1ptVmFVZnZlc3hDZ1huUVdKVU5TZEM0LWtRTXVFUnZTTU5Ga256NWJGdHBLSXNBVExDa1FINWVHb1NEdXdGTEJB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ0dIMVFmclZWUWQxcGQzM3FFMDlZNnphRkxCS1N5TEk3QVV1bHFFd2tHSE4tdWRjbTZ6UENKZHdiQm1lMFdrTDlFODRUbjJGbDFvVXlVRUd0T1dUdnlmZzJSdUc2V3VuWElkZ0ltWHdiR01ybXV3NEtWbnh2THplaTRBQndEaGNtdWk2TkpvLUs?oc=5",
       "source": "ICH",
       "region": "해외",
       "published": "2025-01-15T08:00:00+00:00",
@@ -5725,6 +5543,7 @@
       "matched_keywords": [
         "GMP",
         "quality",
+        "guideline",
         "inspection"
       ]
     },
@@ -5850,14 +5669,13 @@
     },
     {
       "title": "ICH Q9(R1) Annex 1: Q8, Q9 and Q10 Questions & Answers (R5) Current version dated 30 October 2024 - ICH",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbF9MNVQ1Q3FzNEZ6bWdidWViVWl3a2ZLX3ByREh3Tko1UGtzUVZkRndnSjRUVlduLTVNR1R0NnJCMXZYSXYzQVV5RDFuaUNBYkUxUGhJcjk4dk54U3NXWFlJLWU1M1QzUF9tSjdxYTZwbjY5UURodFdkVTlEdjRTVzJtWUR2RFVGd3Z6OVRrVFZjNW9OSWc2bUV5V18?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOGdQRmdPVUdMdUtuaHZsa1lEdnh0N25kY0p0bVJrWGxnUjRmYlhCMFFDSGNFYURWc19nNUZFVXFpZ2FGcC1tN0JYYTNNdkcwYjg5WmYwRlRSZ2RQN1N1dF92ZVZnZEtxXzRLWFAyS3hyeHV3QWctQ01XRll1QlVfUDgzXy15cWtCWXh4Nw?oc=5",
       "source": "ICH",
       "region": "해외",
       "published": "2024-10-30T07:00:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
         "GMP",
-        "quality",
         "inspection"
       ]
     },
@@ -6050,8 +5868,7 @@
       "published": "2024-02-09T08:43:36+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "GMP",
-        "quality"
+        "GMP"
       ]
     },
     {
@@ -6074,17 +5891,6 @@
       "category": "공통·규제",
       "matched_keywords": [
         "inspection"
-      ]
-    },
-    {
-      "title": "Q3C(R9)",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUZuaDdGT09nbFRtQ2JfS0Q3dUdnNmczeXdLUmRoSjRyMFNGcDRPMnpkVDBYdkJGTWxyU0gxS0ZvX29fLUNIazFlWHRyeENzTmVMdVpRbFFMZThRZW1VQy1FLTdHMFdRN2lVdXZyWmVKLTVZbEVLOWVSLVBGYXdXUGE2TWFRTXZzU3ptYzEyUzdncUlCdjUwUlYxR2J6WF8xeHRmbG1kSzMwX0xBekZvLQ?oc=5",
-      "source": "ICH",
-      "region": "해외",
-      "published": "2024-01-24T08:00:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "guideline"
       ]
     },
     {
@@ -6228,7 +6034,7 @@
       ]
     },
     {
-      "title": "Terms of Reference Call for Expression of Interest for ICH Technical/Regulatory Writer",
+      "title": "Terms of Reference Call for Expression of Interest for ICH Technical/Regulatory Writer - ICH",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHBZczk0cnpiRzFLazRPdzJoRHJzM0FjRWprVmJfb1MyM1ZKTzNRbGVsSW5JWmt6Vk5xUU5KWGl6RUJ4M014bDE4aE9KUGZ2SUtLT3QxQTI0Y1loMXA5bnFsTllkOFhvVm5vSWIxLTVkRFJmNElMeXpoWnUyVWRPakNJU045SU95YVZxdHZuX1paZ0lka2NDSmZUaVhHeTJFaXc?oc=5",
       "source": "ICH",
       "region": "해외",
@@ -6309,6 +6115,17 @@
         "quality",
         "guideline",
         "inspection"
+      ]
+    },
+    {
+      "title": "The ICH E6(R3) Draft Guideline Presentation Available Now on the ICH Website - ICH",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUU1dGxFcTd6Q2I5U3pseXJGdUpLNXVUY1dXRE4xa1ZpanFycXluTldLcmZjN2d1dnJVVW1IbEI4SnBZY0tmal9UaEZlcGhzb0dGQVJxXzFkdmhpQ2ZTdkwxZlI2cFlGWmR0bll4WkZLYm9PeEdtcXVSaTgzcHplLUUzaEk3X2s?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2023-06-13T07:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "guideline"
       ]
     },
     {
@@ -6426,17 +6243,6 @@
         "GMP",
         "quality",
         "inspection"
-      ]
-    },
-    {
-      "title": "ICH M11 Public Webinar – Update on Latest Developments Concerning the ICH M11 Harmonised Guideline and Protocol Template - ICH",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEplWE43ZEEzUVlMd3k1QUg3OUx4QXgzME5FNkJSMEFORFZfbnFzTF9kRlBDaEpUc3NmSndBdnY4eXZxbERpNlU3NVpRam5QZ05Gb1hOekNvbU9fcmRta2ZFNW9HV0FEVjliQ2J5YkNrZGw4NXEzY0dSQXYxQkItZEV3aFhfVDRiRDAzYUpVeWhjaVNvVzJId0pNYUxiVDRSM2NtdUhiWGg?oc=5",
-      "source": "ICH",
-      "region": "해외",
-      "published": "2023-01-23T08:00:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "guideline"
       ]
     },
     {
@@ -6593,6 +6399,17 @@
       ]
     },
     {
+      "title": "The ICH M12 Draft Guideline Presentation Available Now on the ICH Website",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUzREcHZhcWlpWXhfeWRQaDdZOUxPMU1aNUdIYl9LNmtFSldVUjZLUnpyYk4wc1ZDaHpQQVFVSjl0UXo4cDVmNmVHUXNYNVZBanNRREozRW1fQnRxOVhjd3FjR2VIdjcybWp5SGxEd1ZNQmdCSVc3ZllQNU9rX2hYc1lZSG5YUQ?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2022-07-15T07:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "guideline"
+      ]
+    },
+    {
       "title": "BIOANALYTICAL METHOD VALIDATION AND STUDY SAMPLE ANALYSIS - ICH",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT19EWmhnRHZQdnFvdFZETlN5cE9tUGEtMHp3RzFVNXhPa253MFd2bFpNYkNKYlVGUXZBNEpBdTAxNU9aMkFhWkpxcTdBT3A1X0J4U2dWdWVuc3JtLWhWV2lNTHdneFppVDMxT1VTbTlyNDlFUGxEalh5UjNsQmZHaGJUbU8?oc=5",
       "source": "ICH",
@@ -6663,17 +6480,6 @@
       ]
     },
     {
-      "title": "2021 Annual Report",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yT3JMYTBGX3ZKUnZhM1ViTUEycFo3dE5VUURfclUxYVNhMHVCVU5JV18xVUZPTjAyaHh3ZmNzQlk2VXdtWXlIS0R3?oc=5",
-      "source": "PIC/S",
-      "region": "해외",
-      "published": "2022-03-25T07:00:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "inspection"
-      ]
-    },
-    {
       "title": "ANALYTICAL PROCEDURE DEVELOPMENT Q14 - ICH",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPekVqN1JvamRYRlVYNVc3Njl6em0zajVmdmgxd1pPTDdFOFV4dVJNR1huNk9mcWpSNjZYRzlNVW5ObV9HRXpySkhHVmpMR1NEOG5uTzlKZXplTEhqb2FVdWFWdUNiMWllYkp4c2t4MXkzUVUyVVZQTlpiUUVsLW13UFQtUVc3aWJxdWw5Uk9NVmxjZnFuenc?oc=5",
       "source": "ICH",
@@ -6704,8 +6510,7 @@
       "category": "공통·규제",
       "matched_keywords": [
         "GMP",
-        "quality",
-        "guideline"
+        "quality"
       ]
     },
     {
@@ -6780,8 +6585,19 @@
       "matched_keywords": [
         "GMP",
         "quality",
-        "guideline",
         "inspection"
+      ]
+    },
+    {
+      "title": "Business Plan M4Q(R2) Common Technical Document on Quality Guideline Endorsed by the Management Committee on 15 November 2021 In - ICH",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTzdVM1kzRmRFV3JvMWVmTDd0eG9NSDZyRlZRU1VSYldWb2Z0QUxMQjRyVDRwaHR6MHlBRkp2YWNKdWtmZkVnN2FWa1lYWVg2NkNwZWFwNVdIRTZLcTlWZUptWWJmWGhscFdwSlNFbUd0VlpFNVE1MWdOMTllMzlKa3lVTUhoUDUxOVpMSUg4b2xtbkE?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2021-11-15T08:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "GMP",
+        "quality"
       ]
     },
     {
@@ -6992,8 +6808,7 @@
       "published": "2021-04-19T07:00:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "GMP",
-        "quality"
+        "GMP"
       ]
     },
     {
@@ -7421,6 +7236,7 @@
       "category": "공통·규제",
       "matched_keywords": [
         "GMP",
+        "quality",
         "guideline"
       ]
     },
@@ -7454,7 +7270,8 @@
       "published": "2020-06-24T18:27:18+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "quality"
+        "quality",
+        "guideline"
       ]
     },
     {
@@ -7572,7 +7389,7 @@
       ]
     },
     {
-      "title": "INTERNATIONAL CONFERENCE ON HARMONISATION OF TECHNICAL REQUIREMENTS FOR REGISTRATION OF PHARMACEUTICALS FOR HUMAN USE -1- Final",
+      "title": "INTERNATIONAL CONFERENCE ON HARMONISATION OF TECHNICAL REQUIREMENTS FOR REGISTRATION OF PHARMACEUTICALS FOR HUMAN USE -1- Final - ICH",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSUlwWFhfWHpCd3lJdlI4TjFfYU1FUnNwMEJaSkJwNUpmNTlGR1diVW0wc1BFeVVEUWJhUmYtS3JSaVU1WXBsUDQ4eVZRd3F1V2dnR0FUR2FySE9rWGt4a3F6Z0pJSlo5XzdWUG9pQVkyYmszcndaemVBd29DSlcxQmZtMA?oc=5",
       "source": "ICH",
       "region": "해외",
@@ -7714,6 +7531,7 @@
       "category": "공통·규제",
       "matched_keywords": [
         "GMP",
+        "quality",
         "inspection"
       ]
     },
@@ -7830,7 +7648,7 @@
       ]
     },
     {
-      "title": "technical and regulatory considerations for pharmaceutical product lifecycle management q12",
+      "title": "technical and regulatory considerations for pharmaceutical product lifecycle management q12 - ICH",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kQk5tOVBEN0tzVld6S3N5VUJFSUxvYWZsd3YxSzF5YUllMkZ3RktvVm03RkZ3ME94OC1tZ2xmYVdBVFl6YkN3NmlieEd0YnV5TS1YQ2c5LWk3RFFEM3hLN05rVElucE91c3lFZHR4T21GQQ?oc=5",
       "source": "ICH",
       "region": "해외",
@@ -8074,7 +7892,6 @@
       "category": "공통·규제",
       "matched_keywords": [
         "GMP",
-        "guideline",
         "inspection"
       ]
     },
@@ -8122,6 +7939,17 @@
       "category": "공통·규제",
       "matched_keywords": [
         "inspection"
+      ]
+    },
+    {
+      "title": "Press Release: ICH to Hold Global Meeting on E8(R1) Guideline on General Considerations for Clinical Trials - ICH",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeEc3UzZSbzNrV1JJZHVBNUpnSkM1bFVpUUY2MTFPVkNqRmZHRlpqZzc5WE9CTkpZNEhjRnMwdmFtYml1ZzI3b3BGYVQ4V3Zia0Q2WnMtLUxRTlF1VUpiYjdSVDhfcEsxNm1RQTYxZmxnQXFtdm9BdjkzU2hnOGFOSmhTSVZxYVV0SzF2RUNfdnpNWm9kbTZ4T0ljZzh4MGZ4ak5CYTN6U2NvLXM?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2019-08-12T07:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "guideline"
       ]
     },
     {
@@ -8344,17 +8172,6 @@
       ]
     },
     {
-      "title": "BIOPHARMACEUTICS CLASSIFICATION SYSTEM-BASED BIOWAIVERS - ICH",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GbTlzNXEzZjRyUEdDS3FJT3VlY1hfWVEyaGtsc1JQY3NxRWR6Z0d3VHAweXp2T3QtUlNrdmx4ZkowU2d4aThaa1ZBLXluNTNURzhOanNHcHpRVmRLZjZYSjZ6WWI2YWF6MVZvdHhnOElhVEpjWW9sOThFeDB6Zw?oc=5",
-      "source": "ICH",
-      "region": "해외",
-      "published": "2018-06-07T07:00:00+00:00",
-      "category": "공통·규제",
-      "matched_keywords": [
-        "guideline"
-      ]
-    },
-    {
       "title": "GMP INSPECTION RELIANCE",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNk02d3dqNXFUYzgtS3BDRGRjLUI1OERXTTNHSkc4eXdJZ05JRUxWd2lXQnN1Yk9manNkOWkteGdlc2NvSGIzaU8xUjhEX19aY2t6MVhvLUVLdkRWQjYyS3VZOWFhNkdLNE9DaHg2T1RmUUp4T2U1UXMwMHZrZVg1dXJweUdTbnM4X0Utek5uOFVicVNYWm4tdzJUTXFzQU1rZjJfNFV0akNhUQ?oc=5",
       "source": "PIC/S",
@@ -8444,7 +8261,6 @@
       "category": "공통·규제",
       "matched_keywords": [
         "GMP",
-        "quality",
         "inspection"
       ]
     },
@@ -8490,7 +8306,6 @@
       "published": "2017-01-06T08:00:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "quality",
         "guideline"
       ]
     },
@@ -9097,6 +8912,17 @@
       ]
     },
     {
+      "title": "Final Concept Paper Addendum for ICH E6: Guideline for Good Clinical Practice dated 2 June 2014 Endorsed by the ICH Steering Com - ICH",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQMzdQZlZ4eFNTREJTVm52ajVYbmZxUmphbUxyNS1GQzdrNmRGTjdXaXlnVWpfRUVHQmZtR3JjUUFONFBlN25UeGptdG1fMlpNOXRiOHQ3OUp6Wk1rLUpYSnBBR3dIbk1KSFRDT3BFUTVoNm5Gbl9IQVdn?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2014-06-05T07:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "quality"
+      ]
+    },
+    {
       "title": "PHARMACEUTICAL INSPECTION CONVENTION PS/W 3/2014 2 June 2014 ANNUAL REPORT 2013 Prepared by the Secretariat Please find attache",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE53MmJYWWhWNFVNck1qYl9FZHdxOTVoS0lQajFHY2doNFdBZ0JQNjFYbHp3Ynhyd1NfS0thSEpYWG5lUmxQRW1iS0FR?oc=5",
       "source": "PIC/S",
@@ -9143,6 +8969,17 @@
       "category": "공통·규제",
       "matched_keywords": [
         "inspection"
+      ]
+    },
+    {
+      "title": "Tokyo ICH Symposium: Hot Topics and influence on Asia - ICH",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVWZnY056Z2RnYzVWUTdGWXJIVVlmUjJvd0FsdFRFbE9TRm9Fel9YcUVFdEh1WlBQYzJWOXh1SzNLOV9tdHJ0c1dDZmxuM2twb1NfdnBCSWtCR0hfejZUY3VuaDFqWGV1V05oMEhyU3RWWWlqbVdJYlM3enJ1NWh5RU9vYjBXZw?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2013-07-26T07:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "GMP"
       ]
     },
     {
@@ -9225,7 +9062,6 @@
       "published": "2011-11-09T08:00:00+00:00",
       "category": "공통·규제",
       "matched_keywords": [
-        "guideline",
         "inspection"
       ]
     },
@@ -9402,7 +9238,6 @@
       "matched_keywords": [
         "GMP",
         "quality",
-        "guideline",
         "inspection"
       ]
     },
@@ -9563,8 +9398,18 @@
       "category": "공통·규제",
       "matched_keywords": [
         "GMP",
-        "quality",
         "inspection"
+      ]
+    },
+    {
+      "title": "Final Business Plan Q10: Pharmaceutical Quality Systems dated 14 October 2005 Endorsed by the ICH SC on 10 November 2005 The iss - ICH",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Nem1yaDMtem4xbTZIRDBZY3RhZ1VSYVZCT2hkdEZtVkt1SEZCNTIzTGZVcFRQVkJYNVVCRlR2aElDMHJmNm5JRjhFYndZbzhaeF9BQ1B5ZFFqY0g0R3REUG83T0hNZVpVS3g2REpMZ1pWTEM5R3NB?oc=5",
+      "source": "ICH",
+      "region": "해외",
+      "published": "2005-10-14T07:00:00+00:00",
+      "category": "공통·규제",
+      "matched_keywords": [
+        "quality"
       ]
     },
     {
